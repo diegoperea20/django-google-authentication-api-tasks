@@ -4,6 +4,17 @@
 
 Django authentication API that replicates Flask functionality, including JWT authentication and Google OAuth aplications tasks.
 
+same project in others backends:
+
+[Fastapi](https://github.com/diegoperea20/fastapi-google-auth-backend-tasks)
+
+[Flask](https://github.com/diegoperea20/flask-rest-api-with-jwt-google-oauth-tasks)
+
+Frontend
+
+[Nextjs](https://github.com/diegoperea20/nextjs-frontend-jwt-api-backend-integration-tasks)
+
+
 ## Features
 
 - ✅ JWT Authentication (registration, login, protected routes)
@@ -200,6 +211,16 @@ Created by [Diego Ivan Perea Montealegre](https://github.com/diegoperea20)
 
 
 # Django Google Authentication API tareas
+
+Mismo proyecto en otros backends:
+
+[Fastapi](https://github.com/diegoperea20/fastapi-google-auth-backend-tasks)
+
+[Flask](https://github.com/diegoperea20/flask-rest-api-with-jwt-google-oauth-tasks)
+
+Frontend
+
+[Nextjs](https://github.com/diegoperea20/nextjs-frontend-jwt-api-backend-integration-tasks)
 
 API de autenticación con Django que replica la funcionalidad de Flask, incluyendo autenticación JWT y Google OAuth aplicacion de tareas.
 
